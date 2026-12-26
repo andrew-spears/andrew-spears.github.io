@@ -1,4 +1,76 @@
 ---
-layout: home
-# Index page
+layout: default
 ---
+<main class="wrap">
+  <header class="intro">
+    <img class="portrait" src="/assets/img/headshot.jpg" width="400" height="500" alt="Andrew Spears">
+    <div>
+      <h1>Andrew Spears</h1>
+      <p>I'm interested in game theory, formal verification, machine learning, and making decisions under uncertainty.</p>
+      <p>I finished my M.Eng in computer science at MIT in 2026, after a bachelor's in math and computer science.</p>
+      <p class="links"><a href="mailto:{{ site.author.email }}">Email</a> <a href="{{ site.github }}">GitHub</a> <a href="{{ site.linkedin }}">LinkedIn</a></p>
+    </div>
+  </header>
+
+  <figure class="profile">
+  <a href="/posts/lcp/">
+    <svg viewBox="-3 0 726 203" role="img" aria-label="Optimal strategy in no-limit continuous poker, plotted as bet size against hand strength">
+      <path class="region" d="M102.9 200.0L106.4 199.7L113.4 199.1L122.7 198.3L133.7 197.4L145.9 196.2L159.2 195.0L173.2 193.6L187.6 192.0L202.4 190.4L217.2 188.6L232.1 186.7L246.9 184.8L261.6 182.7L275.9 180.5L290.0 178.2L303.7 175.9L317.1 173.4L330.1 170.9L342.6 168.2L354.8 165.5L366.5 162.7L377.8 159.8L388.7 156.9L399.1 153.8L409.2 150.7L418.9 147.5L428.2 144.3L437.1 140.9L445.7 137.5L453.9 134.0L461.8 130.5L469.4 126.8L476.7 123.2L483.7 119.4L490.5 115.6L496.9 111.7L503.1 107.7L509.1 103.7L514.8 99.6L520.3 95.5L525.6 91.2L530.7 87.0L535.6 82.6L540.3 78.2L544.9 73.8L549.3 69.3L553.5 64.7L557.6 60.0L561.5 55.4L565.2 50.6L568.9 45.8L572.4 40.9L575.8 36.0L579.1 31.0L582.2 26.0L585.3 20.9L588.3 15.8L591.1 10.6L593.9 5.3L596.6 0.0L720 0L720 200Z"/>
+      <path class="call" d="M102.9 200.0L106.4 199.7L113.4 199.1L122.7 198.3L133.7 197.4L145.9 196.2L159.2 195.0L173.2 193.6L187.6 192.0L202.4 190.4L217.2 188.6L232.1 186.7L246.9 184.8L261.6 182.7L275.9 180.5L290.0 178.2L303.7 175.9L317.1 173.4L330.1 170.9L342.6 168.2L354.8 165.5L366.5 162.7L377.8 159.8L388.7 156.9L399.1 153.8L409.2 150.7L418.9 147.5L428.2 144.3L437.1 140.9L445.7 137.5L453.9 134.0L461.8 130.5L469.4 126.8L476.7 123.2L483.7 119.4L490.5 115.6L496.9 111.7L503.1 107.7L509.1 103.7L514.8 99.6L520.3 95.5L525.6 91.2L530.7 87.0L535.6 82.6L540.3 78.2L544.9 73.8L549.3 69.3L553.5 64.7L557.6 60.0L561.5 55.4L565.2 50.6L568.9 45.8L572.4 40.9L575.8 36.0L579.1 31.0L582.2 26.0L585.3 20.9L588.3 15.8L591.1 10.6L593.9 5.3L596.6 0.0"/>
+      <path class="bet" d="M10.7 0.0L11.1 5.3L11.6 10.6L12.1 15.8L12.6 20.9L13.1 26.0L13.6 31.0L14.2 36.0L14.8 40.9L15.5 45.8L16.2 50.6L16.9 55.4L17.6 60.0L18.4 64.7L19.3 69.3L20.1 73.8L21.1 78.2L22.1 82.6L23.1 87.0L24.2 91.2L25.3 95.5L26.5 99.6L27.8 103.7L29.2 107.7L30.6 111.7L32.1 115.6L33.7 119.4L35.3 123.2L37.1 126.8L38.9 130.5L40.9 134.0L42.9 137.5L45.0 140.9L47.2 144.3L49.6 147.5L52.0 150.7L54.5 153.8L57.1 156.9L59.8 159.8L62.6 162.7L65.4 165.5L68.3 168.2L71.3 170.9L74.3 173.4L77.3 175.9L80.2 178.2L83.1 180.5L85.9 182.7L88.7 184.8L91.2 186.7L93.6 188.6L95.7 190.4L97.6 192.0L99.2 193.6L100.4 195.0L101.4 196.2L102.1 197.4L102.5 198.3L102.8 199.1L102.8 199.7L102.9 200.0L411.4 200.0L414.9 199.7L421.8 199.1L430.9 198.3L441.5 197.4L453.0 196.2L465.2 195.0L477.7 193.6L490.4 192.0L502.9 190.4L515.2 188.6L527.2 186.7L538.7 184.8L549.7 182.7L560.2 180.5L570.2 178.2L579.6 175.9L588.5 173.4L596.8 170.9L604.6 168.2L611.9 165.5L618.7 162.7L625.1 159.8L631.1 156.9L636.6 153.8L641.7 150.7L646.5 147.5L651.0 144.3L655.2 140.9L659.0 137.5L662.6 134.0L666.0 130.5L669.1 126.8L672.1 123.2L674.8 119.4L677.3 115.6L679.7 111.7L681.9 107.7L684.0 103.7L685.9 99.6L687.7 95.5L689.4 91.2L691.0 87.0L692.5 82.6L693.9 78.2L695.2 73.8L696.4 69.3L697.5 64.7L698.6 60.0L699.6 55.4L700.6 50.6L701.5 45.8L702.4 40.9L703.2 36.0L703.9 31.0L704.6 26.0L705.3 20.9L705.9 15.8L706.5 10.6L707.1 5.3L707.7 0.0"/>
+    </svg>
+  </a>
+  <figcaption>Optimal play in <a href="/posts/lcp/">a simplified poker game</a>. Hand strength runs left to right and bet size runs upward. The red line is what to bet, so the biggest bets come from the best and the worst hands. The shaded hands should call.</figcaption>
+</figure>
+
+  <section>
+    <h2>Writing</h2>
+    <ul class="posts">
+      {% for post in site.posts %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Research</h2>
+    <h3>Verified vector assembly</h3>
+    <p class="meta">M.Eng thesis with Adam Chlipala, MIT CSAIL, 2025 to 2026</p>
+    <p><a href="https://github.com/mit-plv/fiat-crypto">Fiat Cryptography</a> generates cryptographic code and proves it correct. I extended its equivalence checker to handle AVX2 vector instructions, then used it to check hand-written assembly for Curve25519 arithmetic. <a href="https://github.com/andrew-spears/mit-thesis/blob/main/src/spears-amspears-meng-eecs-2026-thesis.pdf">Read the thesis (PDF)</a>.</p>
+
+    <h3>Limit continuous poker</h3>
+    <p class="meta">With Ian Ball, MIT Economics, from 2024</p>
+    <p>I solved for the exact equilibrium of a family of poker games in which bets must fall between a minimum and a maximum. The value of the game turns out to have a simple closed form and an unexpected symmetry. <a href="/posts/lcp/">Read the post</a> or <a href="https://github.com/andrew-spears/poker_variant_analysis/blob/main/papers/limit_continuous_poker/main/main.pdf">the paper (PDF)</a>.</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <dl>
+      <dt><a href="https://github.com/andrew-spears/binary-xray-permutations">Binary x-rays of permutations</a></dt>
+      <dd>Notes, data and code on an open conjecture: given n distinct diagonals of an n×n board, when can you place n non-attacking rooks with exactly one on each?</dd>
+      <dt><a href="https://github.com/andrew-spears/array-lang">Array language</a></dt>
+      <dd>A small language, written in Lean, where array shapes are part of the type and get inferred for you.</dd>
+      <dt><a href="https://github.com/andrew-spears/lean-dependency-graph">Lean dependency graph</a></dt>
+      <dd>A VS Code extension that draws how the theorems and definitions in a Lean project depend on each other.</dd>
+      <dt><a href="https://github.com/andrew-spears/othello_solver">FPGA Othello solver</a></dt>
+      <dd>Alpha-beta search in hardware, with a camera that reads the board. It ran 4 times faster than earlier FPGA versions and 50,000 times faster than software.</dd>
+      <dt><a href="https://github.com/zwest808/Pokerbots-Team">Pokerbots</a></dt>
+      <dd>A top-20 finish in MIT's poker bot competition, using Bayesian estimates of the opponent's hand.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Work</h2>
+    <dl>
+      <dt>Virtu Financial, quantitative research intern, 2024 and 2025</dt>
+      <dd>Built and validated predictive models of market behavior, and designed and simulated a market-making strategy on top of them.</dd>
+      <dt>Inkeep, machine learning intern, 2023</dt>
+      <dd>Built a tree-based clustering model for classifying questions by meaning, packaged as a reusable library.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Outside of work</h2>
+    <p>I play classical piano, chess, go and volleyball. At MIT I sprinted for the varsity track and field team.</p>
+  </section>
+</main>

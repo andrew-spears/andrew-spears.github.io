@@ -1,0 +1,88 @@
+/* Colors come from the strategy plots in the poker posts. */
+@font-face { font-family: "STIX Two Text"; src: url("../fonts/stix-two-text.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "STIX Two Text"; src: url("../fonts/stix-two-text-italic.woff2") format("woff2"); font-weight: 400 700; font-style: italic; font-display: swap; }
+
+:root {
+  --paper: #fff; --ink: #14142b; --soft: #55566e; --rule: #dcdcea;
+  --link: #1d1fa3; --bet: #d3121f; --region: #c9cbff; --code: #f3f3fa;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #14152a; --ink: #ececf6; --soft: #a9abc6; --rule: #34365a;
+    --link: #b4b7ff; --bet: #ff6b6f; --region: #34378a; --code: #1e2040;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 1.125rem/1.6 "STIX Two Text", "Times New Roman", serif;
+  overflow-wrap: break-word;
+}
+.wrap {
+  width: 100%; max-width: 46rem; margin: 0 auto;
+  padding-left: max(1.25rem, env(safe-area-inset-left));
+  padding-right: max(1.25rem, env(safe-area-inset-right));
+}
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--bet); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.2; font-weight: 600; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 1.6rem + 2.6vw, 3.1rem); margin: 0 0 .75rem; letter-spacing: -.015em; }
+h2 { font-size: 1.6rem; margin: 3rem 0 1rem; }
+h3 { font-size: 1.2rem; margin: 1.75rem 0 .25rem; }
+p { margin: 0 0 1rem; }
+img { max-width: 100%; height: auto; }
+
+/* Home */
+.intro { display: grid; grid-template-columns: 11rem 1fr; gap: 2rem; align-items: start; padding-top: 4rem; }
+.portrait { display: block; width: 100%; border-radius: 4px; }
+.links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; }
+.links a, .site-footer a { padding: .6rem 0; }
+.profile { margin: 2.5rem 0 0; }
+.profile svg { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--rule); }
+.region { fill: var(--region); }
+.call, .bet { fill: none; vector-effect: non-scaling-stroke; }
+.call { stroke: var(--link); stroke-width: 2; stroke-dasharray: 7 5; }
+.bet { stroke: var(--bet); stroke-width: 3; }
+figcaption, .meta, .date, time { color: var(--soft); }
+figcaption { font-size: 1rem; line-height: 1.5; margin-top: .75rem; }
+.meta { margin-bottom: .5rem; }
+.posts { list-style: none; margin: 0; padding: 0; }
+.posts li { display: flex; justify-content: space-between; gap: 1.5rem; border-top: 1px solid var(--rule); }
+.posts li:last-child { border-bottom: 1px solid var(--rule); }
+.posts a { flex: 1; padding: .7rem 0; }
+.posts time { padding: .7rem 0; white-space: nowrap; }
+dl { margin: 0; }
+dt { font-weight: 600; }
+dd { margin: 0 0 1.25rem; }
+
+/* Posts */
+.post-nav { padding-top: 1.25rem; padding-bottom: 2.5rem; }
+.post-nav a { display: inline-block; padding: .5rem 0; }
+.date { margin-bottom: 2rem; }
+.prose ul, .prose ol { padding-left: 1.4rem; }
+.prose li { margin-bottom: .35rem; }
+.prose img { display: block; margin: 1.75rem auto; background: #fff; border-radius: 4px; }
+.prose blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--region); }
+code { font-size: .88em; background: var(--code); padding: .1em .3em; border-radius: 3px; }
+pre { overflow-x: auto; background: var(--code); padding: 1rem; border-radius: 4px; line-height: 1.45; }
+pre code { padding: 0; background: none; }
+.scroll { overflow-x: auto; margin: 1.5rem 0; }
+table { border-collapse: collapse; font-size: 1rem; line-height: 1.4; }
+th, td { padding: .5rem .9rem .5rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+td:last-child { min-width: 13rem; }
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: .25rem 0; }
+
+.site-footer {
+  display: flex; flex-wrap: wrap; gap: 0 1.5rem;
+  margin-top: 4rem; padding-top: 1rem; padding-bottom: calc(2rem + env(safe-area-inset-bottom));
+}
+
+@media (max-width: 36rem) {
+  .intro { display: block; padding-top: 1.5rem; }
+  .portrait { float: right; width: 34%; margin: .25rem 0 .75rem 1rem; }
+  .links { clear: both; }
+  h2 { margin-top: 2.5rem; }
+}

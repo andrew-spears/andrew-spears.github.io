@@ -51,9 +51,9 @@ Let's see what happens if player A chooses the greedy option and plays Chain 1 f
 
 | Action | Chain 1 | Chain 2 | Chain 3 | Chain 4 | Explanation |
 |--------|---------|---------|---------|---------|-------------|
-| Initial | $\{a_1, a_2, a_3, a_4\} \to \{b_1, b_2, b_3, b_4\}$ | $\{a_5\} \to \{b_3, b_4\}$ | $\{b_2, b_3\}$ | $\{b_1\}$ | A has 5 targets, B has 4 |
-| A plays Chain 1 | $\{b_1, b_2, b_3, b_4\}$ | $\{a_5\} \to \{b_3, b_4\}$ | $\{b_2, b_3\}$ | $\{b_1\}$ | A clears 4 targets at once |
-| B plays Chain 1 | — | $\{a_5\}$ | — | — | B clears all 4 targets and wins |
+| Initial | $\lbrace a_1, a_2, a_3, a_4\rbrace  \to \lbrace b_1, b_2, b_3, b_4\rbrace $ | $\lbrace a_5\rbrace  \to \lbrace b_3, b_4\rbrace $ | $\lbrace b_2, b_3\rbrace $ | $\lbrace b_1\rbrace $ | A has 5 targets, B has 4 |
+| A plays Chain 1 | $\lbrace b_1, b_2, b_3, b_4\rbrace $ | $\lbrace a_5\rbrace  \to \lbrace b_3, b_4\rbrace $ | $\lbrace b_2, b_3\rbrace $ | $\lbrace b_1\rbrace $ | A clears 4 targets at once |
+| B plays Chain 1 | — | $\lbrace a_5\rbrace $ | — | — | B clears all 4 targets and wins |
 
 B wins because playing Chain 1 opened up an instant win for B.
 
@@ -61,10 +61,10 @@ What if A played more conservatively at the start?
 
 | Action | Chain 1 | Chain 2 | Chain 3 | Chain 4 | Explanation |
 |--------|---------|---------|---------|---------|-------------|
-| Initial | $\{a_1, a_2, a_3, a_4\} \to \{b_1, b_2, b_3, b_4\}$ | $\{a_5\} \to \{b_3, b_4\}$ | $\{b_2, b_3\}$ | $\{b_1\}$ | A has 5 targets, B has 4 |
-| A plays Chain 2 | $\{a_1, a_2, a_3, a_4\} \to \{b_1, b_2, b_3, b_4\}$ | $\{b_3, b_4\}$ | $\{b_2, b_3\}$ | $\{b_1\}$ | A clears $a_5$, keeping Chain 1 safe |
-| B plays Chain 3 | $\{a_1, a_2, a_3, a_4\} \to \{b_1, b_4\}$ | $\{b_4\}$ | — | $\{b_1\}$ | B clears $b_2, b_3$, which also removes them from chain 1 |
-| A plays Chain 1 | $\{b_1, b_4\}$ | $\{b_4\}$ | — | $\{b_1\}$ | A clears remaining 4 targets and wins |
+| Initial | $\lbrace a_1, a_2, a_3, a_4\rbrace  \to \lbrace b_1, b_2, b_3, b_4\rbrace $ | $\lbrace a_5\rbrace  \to \lbrace b_3, b_4\rbrace $ | $\lbrace b_2, b_3\rbrace $ | $\lbrace b_1\rbrace $ | A has 5 targets, B has 4 |
+| A plays Chain 2 | $\lbrace a_1, a_2, a_3, a_4\rbrace  \to \lbrace b_1, b_2, b_3, b_4\rbrace $ | $\lbrace b_3, b_4\rbrace $ | $\lbrace b_2, b_3\rbrace $ | $\lbrace b_1\rbrace $ | A clears $a_5$, keeping Chain 1 safe |
+| B plays Chain 3 | $\lbrace a_1, a_2, a_3, a_4\rbrace  \to \lbrace b_1, b_4\rbrace $ | $\lbrace b_4\rbrace $ | — | $\lbrace b_1\rbrace $ | B clears $b_2, b_3$, which also removes them from chain 1 |
+| A plays Chain 1 | $\lbrace b_1, b_4\rbrace $ | $\lbrace b_4\rbrace $ | — | $\lbrace b_1\rbrace $ | A clears remaining 4 targets and wins |
 
 So A wins by waiting to use their big move and avoiding opening up options for B. Notice that this is closely modeling the situation described earlier: chain 1 corresponds to "fruit" or "plant", and chain 2 corresponds to "arachnid".
 
@@ -80,7 +80,7 @@ $$\begin{align*}
 \end{align*}$$
 
 No matter who is to move, the game is a win for player A. This is because target $b_1$ is completely 'trapped' by a win condition for A. For B to win, they must first clear $b_3$ and $a_1, a_2$ to be able to use chain 1. but $a_1, a_2$ are the only targets for A, so A would have won the game before B could get there.
-<!-- 
+{% comment %} 
 We can achieve the same result from a less obvious setup:
 
 $$\begin{align*}
@@ -88,7 +88,7 @@ $$\begin{align*}
 \text{Chain 2}: & \quad \{a_2\} \to \{b_3\}  \\
 \end{align*}$$
 
-Here, player B still needs to remove $a_1$ to reach $b_1$. But to remove $a_1$, $b_3$ must be removed first.   -->
+Here, player B still needs to remove $a_1$ to reach $b_1$. But to remove $a_1$, $b_3$ must be removed first.   {% endcomment %}
 
 ### Logically Forced Wins
 

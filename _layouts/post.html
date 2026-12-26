@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<header class="wrap post-nav"><a href="{{ '/' | relative_url }}">Andrew Spears</a></header>
+<main class="wrap">
+  <article class="prose">
+    <h1>{{ page.title }}</h1>
+    <p class="date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+    {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' | replace: '<table>', '<div class="scroll" tabindex="0" role="region" aria-label="Table"><table>' | replace: '</table>', '</table></div>' }}
+  </article>
+</main>
